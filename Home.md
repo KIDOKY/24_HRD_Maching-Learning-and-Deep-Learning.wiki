@@ -1,1 +1,1 @@
-Welcome to the 24_HRD_Deep-Learning wiki!
+24년도 HRD 머신 러닝과 딥 러닝입니다.
